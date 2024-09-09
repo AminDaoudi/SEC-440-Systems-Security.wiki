@@ -87,3 +87,12 @@ XUBUNTU-LAN
 ![image](https://github.com/user-attachments/assets/749aae26-a196-4cb3-9136-218b6846333a)
 
 
+Reflections, Problems and solutions:
+
+My first issue going into this project was getting successful pings on web01, xubunut wan and lan.
+My solution for these issues was re-do-ing the network configurations. I belive at first, I had added the wrong addresses and gateways. Once solved, 
+there was successful pings.
+
+My second issue that I one of my vrrp's was failing. Solution was to power off VYOS 1 and check if VYOS 2 has backup. Then power on VYOS 1 and check if comes back as master.
+
+This lab was a great first lab to refresh my brain from all the commands. It is a great refresher lab.
