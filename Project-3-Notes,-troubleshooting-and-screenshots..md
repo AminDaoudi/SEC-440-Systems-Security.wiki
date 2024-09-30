@@ -67,8 +67,8 @@ sudo ufw allow 4567
 sudo ufw allow 4568
 sudo ufw allow 4444
 
-restarted on both u1 and u3 machiens, mariadb shows active except u2 still unactive.
+restarted on both u1 and u3 machines, MariaDB shows active except u2 still unactive.
 
-
+SOLUTION: There were some configurations on u2 MariaDB config file that were misspelled. I corrected them restarted MariaDB and it worked. All 3 boxes MariaDB is now active. 
 
 
