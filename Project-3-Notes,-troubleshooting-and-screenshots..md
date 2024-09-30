@@ -71,4 +71,13 @@ restarted on both u1 and u3 machines, MariaDB shows active except u2 still unact
 
 SOLUTION: There were some configurations on u2 MariaDB config file that were misspelled. I corrected them restarted MariaDB and it worked. All 3 boxes MariaDB is now active. 
 
+ss -tlpn command for u1:
+
+![image](https://github.com/user-attachments/assets/05e05a4e-6d89-496b-9d43-60cce1f1604e)
+
+nc -zv 10.0.5.201 3306 command for u2 and u3:
+![image](https://github.com/user-attachments/assets/d31a649a-4216-4272-9763-091f40c5aa28)
+
+![image](https://github.com/user-attachments/assets/9ed13478-49c8-4ac4-9c29-15e4804ba7bd)
+
 
