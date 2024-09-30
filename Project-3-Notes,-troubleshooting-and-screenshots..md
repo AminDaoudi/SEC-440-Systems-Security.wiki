@@ -57,6 +57,17 @@ I tried changing a configuration on /var/lib/mysql/grastate.dat.
 
 safe_to_bootstrap: 0  (changed to 1) - Didn't work.
 
+Next I tried this:
+
+sudo ufw status - INACTIVE
+sudo ufw enable - ACTIVE
+sudo ufw allow ssh
+sudo ufw allow 3306
+sudo ufw allow 4567
+sudo ufw allow 4568
+sudo ufw allow 4444
+
+restarted on both u1 and u3 machiens, mariadb shows active except u2 still unactive.
 
 
 
