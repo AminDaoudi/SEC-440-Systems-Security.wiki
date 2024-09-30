@@ -80,4 +80,12 @@ nc -zv 10.0.5.201 3306 command for u2 and u3:
 
 ![image](https://github.com/user-attachments/assets/9ed13478-49c8-4ac4-9c29-15e4804ba7bd)
 
+Next I went on haproxy and edited /etc/haproxy/haproxy.cfg
+![image](https://github.com/user-attachments/assets/aed70b37-9a88-4fe4-a770-ea1b3ad9811c)
+
+After this, I went on web01 and web02 and installed php-mysql and restarted apache. Went on xubuntu LAN and tested my index.php file and it worked.
+![image](https://github.com/user-attachments/assets/245128ae-e57e-40c3-8679-889c2377304f)
+
+
+
 
