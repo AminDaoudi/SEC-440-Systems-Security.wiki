@@ -86,6 +86,40 @@ Next I went on haproxy and edited /etc/haproxy/haproxy.cfg
 After this, I went on web01 and web02 and installed php-mysql and restarted apache. Went on xubuntu LAN and tested my index.php file and it worked.
 ![image](https://github.com/user-attachments/assets/245128ae-e57e-40c3-8679-889c2377304f)
 
+On mariadb DATABASES AND TABLES;
+
+To create a database you:
+
+![image](https://github.com/user-attachments/assets/bfc2c138-45e5-4e58-ae1c-b35e6837bd51)
+
+Once it is created run the command "USE PETS;"
+
+once you're in the PETS database you want to create a tables called cats;
+
+![image](https://github.com/user-attachments/assets/03c331e8-56a9-4c0d-bbc4-5e98cf016db0)
+
+once you created that table, you can run the command SHOW TABLES; and under Tables_In_Pets it should show the table you created called Cats.
+
+![image](https://github.com/user-attachments/assets/e035800c-a0d0-4cf3-ac77-d48071da5838)
+
+Once this is created head over to web01 and web02 and make sure httpd is still active
+
+Create a .php and .html file in your /var/www/html directory.
+
+![image](https://github.com/user-attachments/assets/531eaff4-f992-44c8-b240-171847c56ab6)
+
+html file:
+![image](https://github.com/user-attachments/assets/35de3f2c-2bbc-4a39-bfa4-c6f84915d109)
+
+Go to your /etc/hosts on your WAN and add in this:
+![image](https://github.com/user-attachments/assets/8b40d2f4-98bc-4be4-9a70-cd514d2edea5)
+
+This is pulling the Ip address and when you type in web-cluster.amin.local, its using the virtual Ip address to go into your httpd.
+
+![image](https://github.com/user-attachments/assets/8f470ec0-da70-4ded-865a-dc014dc77bdd)
+
+Shutting down ha1 web01 and u1 and test redundancy.
+
 
 
 
