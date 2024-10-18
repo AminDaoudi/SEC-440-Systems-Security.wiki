@@ -46,3 +46,8 @@ Since all are domain joined, I was able to use admin username and passwd to add 
 
 Once they are in, I was able to remote connect to each box on WAC.
 
+TROUBLESHOOTING ISSUES:
+
+For a while, I was unable to access wks01-amin on WAC. The password kept failing. 
+
+My solution for this was adding my admin user (amin-adm) to domain admins. Once I did that I tested the login again on WAC and it worked.
