@@ -1,4 +1,4 @@
-**Goal	**
+**Goal**
 Protect and manage server security by using SELinux.
 
 **Objectives**	
