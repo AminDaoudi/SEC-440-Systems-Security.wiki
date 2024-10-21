@@ -22,4 +22,28 @@ Investigate and Resolve SELinux Issues (and Guided Exercise)
 **Lab**	
 Manage SELinux Security
 
+Part 1: Guided Exercise: Change the SELinux Enforcement Mode
+
+ssh student@servera
+
+sudo -i 
+
+Password = student
+
+getenforce command is used to verify the current SELinux mode on servera machine.
+
+Use the VIM /etc/selinux/config and edit the config file changing parameter to enforcing.
+
+Once changed, grep SELINUX: grep '^SELINUX' /etc/selinux/config
+Should show 
+SELINUX=permissive
+SELINUXTYPE=targeted
+
+Verify SELinux mode by sshing into student@servera > getenforce
+
+Return to student user and finish. 
+
+![image](https://github.com/user-attachments/assets/4f691718-b283-4815-8541-014ae76bad54)
+
+
 
